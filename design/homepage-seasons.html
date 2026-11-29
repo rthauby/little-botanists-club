@@ -163,6 +163,79 @@ svg.ill{display:block;width:100%;height:auto;stroke:var(--ink);fill:none;stroke-
 .foot{padding-block:18px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-size:13px;color:var(--inksoft);border-top:2px dashed var(--peach)}
 @media (max-width:720px){.hero{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+[hidden]{display:none!important}
+.site .hand{font-family:var(--hand);line-height:1.2}
+/* page tabs */
+.pages{display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.pages button{font:inherit;font-size:15px;font-weight:700;padding:8px 16px;border-radius:10px;border:1px solid transparent;background:transparent;color:var(--muted);cursor:pointer}
+.pages button[aria-selected="true"]{background:var(--chip);color:var(--fg);border-color:var(--line)}
+.pages button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.pagenote{margin:0;color:var(--muted);max-width:72ch}
+.index li a{color:inherit;text-decoration:none}
+.index li a:hover{text-decoration:underline}
+.crumbs{font-size:13.5px;color:var(--inksoft);padding-top:6px}
+.crumbs a{color:var(--ink);font-weight:600}
+
+/* creature page */
+.cr-hero{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center;padding-block:18px 44px}
+.cr-photo{position:relative;border:2px solid var(--ink);border-radius:22px;overflow:visible;aspect-ratio:4/3;max-width:100%;background:var(--peach)}
+.cr-photo img{display:block;width:100%;height:100%;object-fit:cover;border-radius:20px}
+.cr-photo .nametag{width:min(60%,250px);bottom:-26px}
+.cr-photo .nametag b{font-size:21px}.cr-photo .nametag span{font-size:17px}.cr-photo .nametag em{font-size:14px}
+.cr-hero h3{font-family:var(--head);font-weight:400;font-size:clamp(40px,6vw,64px);line-height:1;margin:0 0 6px}
+.cr-hero .sci{font-style:italic;font-size:18px;margin:0 0 14px;color:var(--inksoft)}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.pills span{font-size:13px;font-weight:700;background:#fff;border:1.5px solid var(--ink);border-radius:999px;padding:2px 10px}
+.cr-body{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding-block:44px}
+.sect{border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.sect h5{margin:0;font-family:var(--head);font-weight:400;font-size:28px;letter-spacing:.04em;line-height:1}
+.sect p{margin:0}
+.sect.see{background:var(--mint);grid-column:1 / -1}
+.sect .free{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:#fff;border-radius:999px;padding:2px 9px}
+.locked{position:relative;overflow:hidden;background:var(--sky)}
+.locked.g{background:var(--butter)}
+.locked .fade{filter:blur(4px);user-select:none;opacity:.7}
+.locked .fade.first{filter:none;opacity:1}
+.unlock{grid-column:1 / -1;border:2px solid var(--ink);border-radius:22px;background:#fff;padding:24px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;box-shadow:8px 8px 0 var(--ink)}
+.unlock .mini{width:110px;aspect-ratio:8.5/11;border:2px solid var(--ink);border-radius:4px;overflow:hidden;transform:rotate(-4deg);background:#fff}
+.unlock .mini img{width:100%;height:100%;object-fit:cover;display:block}
+.unlock h5{margin:0 0 4px;font-family:var(--head);font-weight:400;font-size:28px}
+.unlock p{margin:0 0 14px}
+.unlock .acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.unlock .or{font-size:13px;color:var(--inksoft)}
+.more{padding-block:0 44px}
+.more h5{font-family:var(--head);font-weight:400;font-size:26px;margin:0 0 12px}
+.more ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.more li{background:var(--sky);border-radius:999px;padding:5px 14px;font-weight:600;font-size:14px}
+@media (max-width:720px){.cr-hero,.cr-body{grid-template-columns:1fr}.unlock{grid-template-columns:1fr}}
+
+/* archive page */
+.ar-head{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center;padding-block:18px 40px}
+.ar-head h3{font-family:var(--head);font-weight:400;font-size:clamp(38px,5.6vw,60px);line-height:1;margin:0 0 10px}
+.ar-head p{margin:0 0 6px;max-width:52ch}
+.plan{background:var(--teal);border:2px solid var(--ink);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:8px;align-items:flex-start;box-shadow:8px 8px 0 var(--ink)}
+.plan h4{margin:0;font-family:var(--head);font-weight:400;font-size:28px}
+.plan ul{margin:0;padding-left:20px}
+.plan .price{font-family:var(--hand);font-size:22px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-block:28px 18px}
+.filters span{font-size:14px;color:var(--inksoft);margin-right:4px}
+.filters b{font-weight:600;font-size:14px;border:1.5px solid var(--ink);border-radius:999px;padding:4px 12px;background:#fff}
+.filters b.on{background:var(--ink);color:#fff}
+.issues{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding-bottom:44px}
+.iss{background:#fff;border:2px solid var(--ink);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.iss .cov{aspect-ratio:8.5/11;max-width:100%;position:relative;border-bottom:2px solid var(--ink);display:grid;place-items:center}
+.iss .cov img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.iss .cov svg.ill{width:44%}
+.iss .cov .badge{position:absolute;top:10px;left:10px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:2px 9px;background:#fff;border:1.5px solid var(--ink)}
+.iss .cov .badge.freeb{background:var(--butter)}
+.iss .meta{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.iss .meta strong{font-family:var(--head);font-weight:400;font-size:20px;line-height:1.05}
+.iss .meta small{color:var(--inksoft);font-size:13px}
+.iss .meta .acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.iss .meta .btn{padding:6px 12px;font-size:13px}
+@media (max-width:860px){.issues{grid-template-columns:repeat(2,1fr)}.ar-head{grid-template-columns:1fr}}
+@media (max-width:440px){.issues{grid-template-columns:1fr}}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -181,9 +254,16 @@ svg.ill{display:block;width:100%;height:auto;stroke:var(--ink);fill:none;stroke-
 
 <div class="wrap">
   <header class="intro">
-    <h1>Your homepage, shaped by Issue No. 14</h1>
-    <p>Same pastel look and seasons as before, now using the real Autumn guide: its cover up top, the "Hello, my name is" tags, See it / Know it / Grow it, the two of you, and every creature you've featured so far. Try the season buttons. Only Autumn has real photos, the other seasons show where future issues would go.</p>
+    <h1>Your website, shaped by Issue No. 14</h1>
+    <p>Same pastel look and seasons as before, now using the real Autumn guide: its cover up top, the "Hello, my name is" tags, See it / Know it / Grow it, the two of you, and every creature you've featured so far. Use the tabs to see the homepage, a creature page and the field guide archive.</p>
   </header>
+
+  <div class="pages" role="tablist" aria-label="Preview page">
+    <button type="button" role="tab" data-page="home" aria-selected="true">Homepage</button>
+    <button type="button" role="tab" data-page="creature" aria-selected="false">A creature page</button>
+    <button type="button" role="tab" data-page="archive" aria-selected="false">Field guide archive</button>
+  </div>
+  <p class="pagenote" id="pagenote">The homepage. Try the season buttons, or click a creature near the bottom to open its page.</p>
 
   <div class="switch" role="group" aria-label="Preview season">
     <span>Preview in:</span>
@@ -193,7 +273,7 @@ svg.ill{display:block;width:100%;height:auto;stroke:var(--ink);fill:none;stroke-
     <button type="button" data-s="winter" aria-pressed="false"><i style="background:#D8E7EF"></i>Winter</button>
   </div>
 
-  <div class="frame"><div class="bar"><i></i><i></i><i></i><b>littlebotanistsclub.com</b></div>
+  <div class="frame" data-view="home"><div class="bar"><i></i><i></i><i></i><b>littlebotanistsclub.com</b></div>
     <div class="site" id="site" data-season="autumn">
       <div class="top">
         <div class="in nav">
@@ -272,9 +352,9 @@ svg.ill{display:block;width:100%;height:auto;stroke:var(--ink);fill:none;stroke-
         <h4>Every creature we've featured so far</h4>
         <p class="hand">33 friends across 14 issues, and counting</p>
         <div class="cols">
-          <div class="col"><h5>Flora <small>12</small></h5><ul><li>Northern Spicebush</li><li>Virginia Bluebell</li><li>Mayapple</li><li>Pawpaw</li><li class="new">American Sycamore</li><li>Christmas Fern</li><li>Eastern Skunk Cabbage</li><li>American Holly</li><li>Dutchman's Breeches</li><li>Milkweed</li><li>Witch Hazel</li><li>Jewelweed</li></ul></div>
-          <div class="col"><h5>Fauna <small>11</small></h5><ul><li>American Toad</li><li>Eastern Cottontail</li><li>Eastern Chipmunk</li><li>Big Brown Bat</li><li class="new">Wild Turkey</li><li>Pileated Woodpecker</li><li>Virginia Opossum</li><li>Eastern Gray Squirrel</li><li>Bumblebee</li><li>Luna Moth</li><li>Ruby-Throated Hummingbird</li></ul></div>
-          <div class="col"><h5>Funga <small>10</small></h5><ul><li>Yellow Morel</li><li>Dryad's Saddle</li><li>Splitgill Mushroom</li><li>Witches Butter</li><li class="new">Turkey Tail</li><li>Velvet Shank</li><li>Winter Oyster</li><li>Wood Ear</li><li>Common Puffball</li><li>Golden Chanterelle</li></ul></div>
+          <div class="col"><h5>Flora <small>12</small></h5><ul><liNone><a href="#site" data-go="creature">Northern Spicebush</a></li><liNone><a href="#site" data-go="creature">Virginia Bluebell</a></li><liNone><a href="#site" data-go="creature">Mayapple</a></li><liNone><a href="#site" data-go="creature">Pawpaw</a></li><li class="new"><a href="#site" data-go="creature">American Sycamore</a></li><liNone><a href="#site" data-go="creature">Christmas Fern</a></li><liNone><a href="#site" data-go="creature">Eastern Skunk Cabbage</a></li><liNone><a href="#site" data-go="creature">American Holly</a></li><liNone><a href="#site" data-go="creature">Dutchman's Breeches</a></li><liNone><a href="#site" data-go="creature">Milkweed</a></li><liNone><a href="#site" data-go="creature">Witch Hazel</a></li><liNone><a href="#site" data-go="creature">Jewelweed</a></li></ul></div>
+          <div class="col"><h5>Fauna <small>11</small></h5><ul><liNone><a href="#site" data-go="creature">American Toad</a></li><liNone><a href="#site" data-go="creature">Eastern Cottontail</a></li><liNone><a href="#site" data-go="creature">Eastern Chipmunk</a></li><liNone><a href="#site" data-go="creature">Big Brown Bat</a></li><li class="new"><a href="#site" data-go="creature">Wild Turkey</a></li><liNone><a href="#site" data-go="creature">Pileated Woodpecker</a></li><liNone><a href="#site" data-go="creature">Virginia Opossum</a></li><liNone><a href="#site" data-go="creature">Eastern Gray Squirrel</a></li><liNone><a href="#site" data-go="creature">Bumblebee</a></li><liNone><a href="#site" data-go="creature">Luna Moth</a></li><liNone><a href="#site" data-go="creature">Ruby-Throated Hummingbird</a></li></ul></div>
+          <div class="col"><h5>Funga <small>10</small></h5><ul><liNone><a href="#site" data-go="creature">Yellow Morel</a></li><liNone><a href="#site" data-go="creature">Dryad's Saddle</a></li><liNone><a href="#site" data-go="creature">Splitgill Mushroom</a></li><liNone><a href="#site" data-go="creature">Witches Butter</a></li><li class="new"><a href="#site" data-go="creature">Turkey Tail</a></li><liNone><a href="#site" data-go="creature">Velvet Shank</a></li><liNone><a href="#site" data-go="creature">Winter Oyster</a></li><liNone><a href="#site" data-go="creature">Wood Ear</a></li><liNone><a href="#site" data-go="creature">Common Puffball</a></li><liNone><a href="#site" data-go="creature">Golden Chanterelle</a></li></ul></div>
         </div>
       </div>
 
@@ -285,6 +365,72 @@ svg.ill{display:block;width:100%;height:auto;stroke:var(--ink);fill:none;stroke-
         </div>
       </div>
 
+      <div class="in foot"><span>Educators and youth programs: feel free to print and share our guides with your class.</span><span>© Little Botanists Club · est. 2020</span></div>
+    </div>
+  </div>
+
+  <div class="frame" data-view="creature" hidden><div class="bar"><i></i><i></i><i></i><b>littlebotanistsclub.com/creatures/wild-turkey</b></div>
+    <div class="site" data-season="autumn">
+      <div class="top">
+        <div class="in nav">
+          <div class="brand"><span class="logo" role="img" aria-label="Little Botanists Club logo"></span>Little Botanists Club</div>
+          <ul><li>About</li><li>Field Guides</li><li>Membership</li><li>Shop</li></ul>
+        </div>
+        <div class="in crumbs"><a href="#site" data-go="home">Every creature</a> › Fauna › Wild Turkey</div>
+        <div class="in cr-hero">
+          <div class="cr-photo"><img class="turkImg" alt="A flock of wild turkeys walking through a field"><div class="nametag"><b>Hello, my name is</b><span>Wild Turkey<em>Meleagris gallopavo</em></span></div></div>
+          <div>
+            <h3>Wild Turkey</h3>
+            <p class="sci">Meleagris gallopavo</p>
+            <div class="pills"><span>Fauna</span><span>Autumn</span><span>Issue No. 14 · Nov 2026</span></div>
+            <p class="hand" style="font-size:22px;margin:0">"Now if you excuse me, I am off to eat some acorns, berries and maybe some frogs."</p>
+          </div>
+        </div>
+      </div>
+      <div class="in cr-body">
+        <div class="sect see"><span class="free">Free to read</span><h5>SEE IT</h5><p>Wild turkeys can be spotted in open woodlands, grasslands, savannas and swamps. The turkeys above were spotted in the field behind Kerri's house this time last year. Listen for their calls and try to spot their movement. Females with their brownish plumage blend in rather well with their surroundings. Luckily, they are large birds and travel in groups, which makes them hard to miss!</p></div>
+        <div class="sect locked"><h5>KNOW IT</h5><p class="fade first">I am going to stop you right there. Do NOT gobble-gobble at me!</p><p class="fade" aria-hidden="true">That is a sound toms, male turkeys, make to invite mates and to establish dominance. And this is not what we are doing here, right? I am a hen and I have a very diverse arsenal of sounds…</p></div>
+        <div class="sect locked g"><h5>GROW (FOR) IT</h5><p class="fade first">If you happen to have a large property, surrounded by woods,</p><p class="fade" aria-hidden="true">there are quite a few things that you can plant to attract wild turkeys. White oak will provide them with food and roosting opportunities. Shrubs, like viburnums…</p></div>
+        <div class="unlock">
+          <div class="mini"><img class="coverImg" alt="Cover of Issue No. 14"></div>
+          <div>
+            <h5>Read the rest in the Autumn '26 guide</h5>
+            <p>Know it, Grow it, plus the sycamore, turkey tail, an activity page and the season's book list.</p>
+            <div class="acts"><a class="btn" href="#site">Become a member</a><span class="or">unlocks all 14 guides</span><a class="btn ghost" href="#site">Buy this issue</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="in more">
+        <h5>More fauna to meet</h5>
+        <ul><li>Eastern Cottontail</li><li>Pileated Woodpecker</li><li>Virginia Opossum</li><li>Luna Moth</li><li>Big Brown Bat</li></ul>
+      </div>
+      <div class="in foot"><span>Educators and youth programs: feel free to print and share our guides with your class.</span><span>© Little Botanists Club · est. 2020</span></div>
+    </div>
+  </div>
+
+  <div class="frame" data-view="archive" hidden><div class="bar"><i></i><i></i><i></i><b>littlebotanistsclub.com/field-guides</b></div>
+    <div class="site" data-season="autumn">
+      <div class="top">
+        <div class="in nav">
+          <div class="brand"><span class="logo" role="img" aria-label="Little Botanists Club logo"></span>Little Botanists Club</div>
+          <ul><li>About</li><li>Field Guides</li><li>Membership</li><li>Shop</li></ul>
+        </div>
+        <div class="in ar-head">
+          <div>
+            <h3>The field guide archive</h3>
+            <p class="hand" style="font-size:22px;color:var(--inksoft);margin:0 0 10px">14 issues and 33 creatures since March 2023</p>
+            <p>The newest guide is always free by email. Every past guide is here to read and print, for members or one issue at a time.</p>
+          </div>
+          <div class="plan">
+            <h4>Members get them all</h4>
+            <ul><li>Every past field guide, and each new one as it joins the archive</li><li>All activity pages, ready to print</li><li>Supports Kerri &amp; Katya's work</li></ul>
+            <span class="price">Price to be decided</span>
+            <a class="btn" href="#site">Become a member</a>
+          </div>
+        </div>
+      </div>
+      <div class="in filters"><span>Show:</span><b class="on">All</b><b>Spring</b><b>Summer</b><b>Autumn</b><b>Winter</b><b>Flora</b><b>Fauna</b><b>Funga</b></div>
+      <div class="in issues" id="issues"></div>
       <div class="in foot"><span>Educators and youth programs: feel free to print and share our guides with your class.</span><span>© Little Botanists Club · est. 2020</span></div>
     </div>
   </div>
@@ -334,4 +480,22 @@ function show(k){const s=S[k];site.dataset.season=k;
   document.querySelectorAll('.switch button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===k));}
 document.querySelectorAll('.switch button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.s)));
 show('autumn');
+
+// --- page tabs, creature + archive pages ---
+const turk=S.autumn.finds[1][3], cover=document.querySelector('.issue.real img').getAttribute('src');
+document.querySelectorAll('.turkImg').forEach(i=>i.src=turk);
+document.querySelectorAll('.coverImg').forEach(i=>i.src=cover);
+const NOTES={home:'The homepage. Try the season buttons, or click a creature near the bottom to open its page.',
+  creature:'What every creature in the list links to. "See it" is free for anyone, and the rest unlocks with a membership or by buying that issue. Shown as it will look once the Winter issue is out and Autumn has moved to the archive.',
+  archive:'Every past guide in one place. The latest is free; members open everything; anyone can buy a single issue. Older covers are placeholders until we add your real ones.'};
+function page(k){document.querySelectorAll('[data-view]').forEach(f=>f.hidden=f.dataset.view!==k);
+  document.querySelectorAll('.pages button').forEach(b=>b.setAttribute('aria-selected',b.dataset.page===k));
+  document.querySelector('.switch').hidden=k!=='home';
+  document.getElementById('pagenote').textContent=NOTES[k];
+  document.querySelector('.pages').scrollIntoView({block:'start',behavior:'smooth'});}
+document.querySelectorAll('.pages button').forEach(b=>b.addEventListener('click',()=>page(b.dataset.page)));
+document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(a){e.preventDefault();page(a.dataset.go)}});
+const ISS=[[14,'Autumn 2026','American Sycamore · Wild Turkey · Turkey Tail',1],[13,'Season to come','Creatures from your files',0],[12,'Season to come','Creatures from your files',0],[11,'Season to come','Creatures from your files',0],[10,'Season to come','Creatures from your files',0],[9,'Season to come','Creatures from your files',0],[8,'Season to come','Creatures from your files',0],[1,'March 2023','Our very first field guide',0]];
+const cols=['var(--mint)','var(--butter)','var(--peach)','var(--sky)'];
+document.getElementById('issues').innerHTML=ISS.map(([n,t,c,real],i)=>`<div class="iss"><div class="cov" style="background:${cols[i%4]}">${real?`<img src="${cover}" alt="Cover of Issue No. ${n}">`:`<svg class="ill" viewBox="0 0 64 64"><use href="#leafheart"/></svg>`}<span class="badge ${real?'freeb':''}">${real?'Free right now':'Members'}</span></div><div class="meta"><small>Issue No. ${n}</small><strong>${t}</strong><small>${c}</small><div class="acts">${real?'<a class="btn" href="#site">Get it free by email</a>':'<a class="btn" href="#site">Read as member</a><a class="btn ghost" href="#site">Buy issue</a>'}</div></div></div>`).join('');
 </script>
